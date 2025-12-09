@@ -1,0 +1,128 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  color: #333;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Lora', serif;
+}
+
+.section-main {
+  text-align: center;
+  padding: 50px;
+  background-color: #8fbc8f;
+}
+
+.section-main-logo {
+  width: 100px;
+}
+
+.section-main-title {
+  font-size: 48px;
+  color: #556b2f;
+}
+
+.section-main-subtitle {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.section-main-button {
+  padding: 10px 20px;
+  background-color: #556b2f;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.second-section {
+  display: flex;
+  padding: 40px;
+  background-color: #f9f9f9;
+}
+
+.second-section-img {
+  width: 40%;
+  margin-right: 20px;
+}
+
+.second-section-info {
+  width: 60%;
+}
+
+.section-subtitle {
+  color: #556b2f;
+  font-size: 20px;
+}
+
+.section-title {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.second-section-text {
+  margin: 15px 0;
+}
+
+.second-section-name2 {
+  font-weight: bold;
+}
+
+.third-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.third-section-books {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.third-section-book {
+  width: 200px;
+  margin: 20px;
+  border: 1px solid #ccc;
+  padding: 15px;
+  background-color: #fff;
+}
+
+.book-img {
+  width: 100%;
+  height: auto;
+}
+
+.footer {
+  background-color: #AAA;
+  color: #fff;
+  padding: 40px;
+  text-align: center;
+}
+
+.footer-text-main {
+  font-weight: bold;
+}
+
+.footer-form {
+  margin-top: 20px;
+}
+
+.form-title {
+  margin: 10px 0 5px;
+}
+
+.form-input {
+  width: 80%;
+  padding: 8px;
+  margin-bottom: 15px;
+}
+
+.footer-button {
+  padding: 10px 20px;
+  background-color: #8fbc8f;
+  border: none;
+  cursor: pointer;
+}
